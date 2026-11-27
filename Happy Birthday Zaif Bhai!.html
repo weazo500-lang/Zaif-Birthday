@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday Zaif Bhai!</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ff7a1a;--card:#fff3e0;--ink:#fff7e6;--dark:#1f1005;--y:#ffd23f;--p:#ff5fa2;--c:#3ee0ff;--g:#7dff6a;--r:#ff3b3b;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);background-image:radial-gradient(#ffffff40 2px,transparent 2px);background-size:24px 24px;color:var(--dark);font-family:"DM Sans",system-ui,sans-serif;line-height:1.5;overflow-x:hidden}
+h1,h2,.d{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif}
+h2{font-size:32px;font-weight:800;margin:0 0 6px;line-height:1.05}
+section{padding:54px 20px;max-width:520px;margin:0 auto}
+.sub{margin:0 0 22px;opacity:.8}
+.box{border:3px solid var(--dark);box-shadow:6px 6px 0 var(--dark);border-radius:22px}
+button{font:inherit;cursor:pointer;border:3px solid var(--dark);box-shadow:4px 4px 0 var(--dark);font-weight:800;font-size:17px;padding:13px 22px;border-radius:16px;min-height:48px;background:var(--y);color:var(--dark);touch-action:manipulation}
+button:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--dark)}
+button:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+.tape{background:var(--y);color:var(--dark);border-block:3px solid var(--dark);overflow:hidden;white-space:nowrap;font-weight:800;padding:8px 0;transform:rotate(-2deg);margin:0 -10px}
+.tape div{display:inline-block;animation:mq 14s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;overflow:hidden;padding:30px 20px}
+.fl{position:absolute;font-size:34px;animation:fy 4s ease-in-out infinite}
+@keyframes fy{50%{transform:translateY(-18px) rotate(12deg)}}
+.badge{background:var(--g);color:var(--dark);font-weight:800;padding:6px 16px;border-radius:99px;border:3px solid var(--dark);box-shadow:4px 4px 0 var(--dark);transform:rotate(-4deg);margin-bottom:14px}
+.hero h1{font-size:clamp(64px,22vw,110px);line-height:.9;margin:0;font-weight:800;color:var(--ink);text-shadow:3px 3px 0 var(--dark),6px 6px 0 var(--dark);animation:pop .8s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes pop{from{transform:scale(.2) rotate(-10deg);opacity:0}}
+.hero .bug{margin:26px 0;font-weight:500;font-size:18px}
+#big{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8a8a,var(--r) 55%,#a80f0f);font-size:20px;color:#fff;box-shadow:0 10px 0 #6e0909,0 14px 0 var(--dark);border:3px solid var(--dark);animation:pulse 1.2s infinite}
+#big:active{transform:translateY(8px);box-shadow:0 2px 0 #6e0909,0 6px 0 var(--dark)}
+@keyframes pulse{50%{transform:scale(1.06)}}
+.shake{animation:sh .4s}
+@keyframes sh{25%{transform:translateX(-8px) rotate(-3deg)}75%{transform:translateX(8px) rotate(3deg)}}
+#hm{min-height:28px;margin-top:22px;font-weight:800;color:var(--dark)}
+.cakebox{background:var(--card);padding:22px 14px;text-align:center}
+.flame{transform-origin:50% 100%;animation:fl2 .3s ease-in-out infinite alternate}
+@keyframes fl2{to{transform:scale(1.15,.9) rotate(4deg)}}
+.smoke{opacity:0;stroke:#8a7a6a!important}.out .flame{display:none}.out .smoke{opacity:.8;transition:opacity 1.2s}
+#cakemsg{min-height:30px;margin:10px 0 14px;font-weight:800;color:var(--dark)}
+.note{padding:26px 20px;min-height:170px;font-size:21px;line-height:1.3;font-weight:500;color:var(--dark);display:flex;align-items:center;transition:transform .25s}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:18px}
+.sky{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+.b{aspect-ratio:3/4;border-radius:50% 50% 46% 46%;padding:0;font-size:32px;position:relative;box-shadow:3px 3px 0 var(--dark)}
+.b.gone{visibility:hidden}
+#wish{background:var(--card);padding:16px;min-height:72px;font-size:17px}
+.stat{margin-bottom:16px}
+.stat div{display:flex;justify-content:space-between;font-weight:800}
+.bar{height:20px;background:var(--dark);border-radius:99px;overflow:hidden;border:3px solid var(--dark)}
+.bar i{display:block;height:100%;width:0;transition:width 1.4s cubic-bezier(.2,.9,.3,1)}
+#mc{font-size:21px;padding:22px 26px;width:100%;margin-top:6px;background:var(--p)}
+#mcn{font-size:42px;font-weight:800;color:var(--dark);margin-top:12px;text-align:center}
+.letter{background:var(--ink);color:#2b1d3f;padding:26px 20px;font-size:18px;transform:rotate(-1deg)}
+.letter h2{font-size:27px;margin-bottom:14px;color:#2b1d3f}
+.letter p{margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 14px}.chip{padding:8px 15px;border:3px solid var(--dark);box-shadow:3px 3px 0 var(--dark);border-radius:99px;font-weight:800;opacity:0;transform:scale(.3) rotate(-8deg);transition:.35s cubic-bezier(.2,1.6,.4,1)}.chip.on{opacity:1;transform:rotate(var(--rot))}#fin{opacity:0;transition:opacity .6s;font-size:28px;text-align:center;margin-top:18px;line-height:1.15;font-weight:800}#fin.on{opacity:1}
+footer{text-align:center;opacity:.7;padding:20px 20px 50px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<section class="hero">
+  <span class="fl" style="left:8%;top:10%">🎮</span><span class="fl" style="right:9%;top:14%;animation-delay:.6s">🎂</span>
+  <span class="fl" style="left:12%;bottom:12%;animation-delay:1.2s">😂</span><span class="fl" style="right:10%;bottom:16%;animation-delay:1.8s">😎</span>
+  <div class="badge d">LEVEL UP! ⬆️</div>
+  <h1>Zaif<br>Bhai</h1>
+  <p class="bug">Age +1 ho gayi, par akal abhi bhi 404 not found. 🐛</p>
+  <button id="big" class="d" aria-label="Red button">DABA<br>MAT!</button>
+  <div id="hm" aria-live="polite"></div>
+</section>
+
+<div class="tape d"><div>🎂 HAPPY BIRTHDAY ZAIF BHAI 🎮 LEVEL UP 😎 MEME LORD 🔥 &nbsp; 🎂 HAPPY BIRTHDAY ZAIF BHAI 🎮 LEVEL UP 😎 MEME LORD 🔥 &nbsp; 🎂 HAPPY BIRTHDAY ZAIF BHAI 🎮 LEVEL UP 😎 MEME LORD 🔥 &nbsp; 🎂 HAPPY BIRTHDAY ZAIF BHAI 🎮 LEVEL UP 😎 MEME LORD 🔥 &nbsp;</div></div>
+
+<section id="cake">
+  <h2>Pehle ye cake kaat 🎂</h2>
+  <p class="sub">Wish maang, phir phoonk maar. Aur dhyaan rakh, thook mat udaana cake pe, kutte. 😂</p>
+  <div class="cakebox box" id="cakebox">
+    <svg viewBox="0 0 260 215" width="100%" style="max-width:290px" role="img" aria-label="Birthday cake">
+      <g><rect x="78" y="62" width="10" height="42" rx="3" fill="#3ee0ff"/><path class="flame" d="M83 36c9 10 9 18 0 24-9-6-9-14 0-24z" fill="#ffd23f"/><path class="smoke" d="M83 30c-6-8 6-12 0-20" stroke="#fff" fill="none" stroke-width="3" stroke-linecap="round"/></g>
+      <g><rect x="125" y="52" width="10" height="52" rx="3" fill="#ff5fa2"/><path class="flame" d="M130 26c9 10 9 18 0 24-9-6-9-14 0-24z" fill="#ffd23f"/><path class="smoke" d="M130 20c-6-8 6-12 0-20" stroke="#fff" fill="none" stroke-width="3" stroke-linecap="round"/></g>
+      <g><rect x="172" y="62" width="10" height="42" rx="3" fill="#7dff6a"/><path class="flame" d="M177 36c9 10 9 18 0 24-9-6-9-14 0-24z" fill="#ffd23f"/><path class="smoke" d="M177 30c-6-8 6-12 0-20" stroke="#fff" fill="none" stroke-width="3" stroke-linecap="round"/></g>
+      <rect x="40" y="104" width="180" height="40" rx="10" fill="#ff5fa2" stroke="#0d0826" stroke-width="3"/>
+      <rect x="22" y="144" width="216" height="52" rx="12" fill="#ffd23f" stroke="#0d0826" stroke-width="3"/>
+      <path d="M22 160q18 14 36 0t36 0 36 0 36 0 36 0 36 0v8H22z" fill="#fff7e6"/>
+    </svg>
+    <div id="cakemsg" class="d"></div>
+    <button id="blow">Phoonk maar 💨</button>
+  </div>
+  <p class="sub" style="margin:16px 0 0">P.S. Ye cake sirf dekhne ke liye hai pagal, screen mat chaatna. 🍰<br>P.P.S. Treat tera baaki hai, bhoolna mat, kanjoos. 💸</p>
+</section>
+
+<section id="why">
+  <h2>Tu special kyun hai 💛</h2>
+  <p class="sub">Ek-ek reason tap karke padh.</p>
+  <div class="note box d" id="note" aria-live="polite"></div>
+  <div class="row"><b id="count"></b><button id="next">Agla reason</button></div>
+</section>
+
+<section id="memes">
+  <h2>Tere memes ka asar 😂</h2>
+  <p class="sub">Tere memes dekh dekh ke main bhi pagal ho gaya hoon. Tap kar, kutte.</p>
+  <button id="mc" class="box d">😂 Hans diya!</button>
+  <div id="mcn" class="d">0</div>
+</section>
+
+<section id="pop">
+  <h2>Gubbare phodo 🎈</h2>
+  <p class="sub">Har gubbare mein ek wish hai. Chup chaap phod, zyada dimaag mat laga. 🎈</p>
+  <div class="sky" id="sky"></div>
+  <div id="wish" class="box" aria-live="polite">Koi bhi gubbara tap kar.</div>
+</section>
+
+<section id="stats">
+  <h2>Zaif ke stats 🎮</h2>
+  <p class="sub">Official character sheet.</p>
+  <div class="box" style="background:var(--card);padding:20px" id="sl"></div>
+</section>
+
+<section id="gali">
+  <h2>Zaif ki sachchi pehchaan 🪪</h2>
+  <p class="sub">Tu hai ye sab. Tap kar aur ek-ek karke nikal.</p>
+  <button id="gb">Galiyan nikalo 🔓</button>
+  <div class="chips" id="chips"></div>
+  <div id="fin" class="d">Itna sab hone ke baad bhi...<br>Ur still my brother 🫂</div>
+</section>
+
+<section id="letter">
+  <div class="letter box">
+    <h2>Zaif bhai... 💌</h2>
+    <p>I am really very lucky to have you in my life. Waise toh hum real life mein milte nahi hain, but jo games khele hain aur chats pe jo baatein hui hain, wo mere liye kaafi best memories hain.</p>
+    <p>Mera din kitna bhi wahiyaat ho, tere bheje hue memes dekh ke hans hi deta hoon.</p>
+    <p>Abhi recently jab raat ko hamari baat hui thi, main kaafi zyada overthink karke ro raha tha, but trust me, tere se baat karke dil ki jo heaviness thi wo chali gayi aur main hasa bhi, acha bhi laga.</p>
+    <p>Bhai, dil se chahta hoon ki tu hamesha meri life mein rahe aur hamari dosti aur mazboot ho jaaye. ❤️</p>
+  </div>
+</section>
+
+<footer class="d">Made with ❤️ for Zaif, mere pagal kutte bhai</footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const reasons=["Tu mujhe daily hasata hai. 😂","Tune kabhi mera bura nahi chaha. Thanks yawrrr 🙏","Maine 2 baar tujhe naraz kiya tha Radhika wali baaton ko leke, jismein obviously main over-react kar raha tha, but tune ittu sa bhi khud ko distant nahi kiya. Love you yawrrr ❤️","Tu bohot handsome aur perfect hai 😎"];
+const bg=["var(--y)","var(--c)","var(--p)","var(--g)"];
+const wishes=["Saare sapne is saal poore hon ✨","Itna paisa aaye ki mujhe treat de sake, kanjoos 💸","Gaming mein har match ka MVP ban, noob 🎮","Saari tension bhaag jaaye 😎","Dil ki har mannat poori ho 🤲","Tu aise hi pagal rehna, kabhi mat sudharna 🔥"];
+const stats=[["Handsomeness","100 / 100","100%","var(--y)"],["Hasane ki power","OVER 9000","100%","var(--p)"],["Meme supply","UNLIMITED","96%","var(--c)"],["Dosti level","MAX","100%","var(--g)"],["Akal","LOADING...","8%","var(--c)"],["Chutiyaness","99 / 100","99%","var(--r)"]];
+const cv=$("#confetti"),cx=cv.getContext("2d");let bits=[],raf=0;
+function fit(){cv.width=innerWidth;cv.height=innerHeight}fit();addEventListener("resize",fit);
+function boom(n=120){const c=["#ffd23f","#ff5fa2","#3ee0ff","#7dff6a","#fff7e6"];
+for(let i=0;i<n;i++)bits.push({x:innerWidth/2,y:innerHeight*.6,vx:(Math.random()-.5)*15,vy:-Math.random()*17-4,s:6+Math.random()*7,r:Math.random()*6,c:c[i%5],l:110});
+if(!raf)raf=requestAnimationFrame(tick)}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);bits=bits.filter(b=>b.l-->0);
+for(const b of bits){b.x+=b.vx;b.y+=b.vy;b.vy+=.45;b.vx*=.99;b.r+=.2;cx.save();cx.translate(b.x,b.y);cx.rotate(b.r);cx.fillStyle=b.c;cx.globalAlpha=Math.min(1,b.l/30);cx.fillRect(-b.s/2,-b.s/4,b.s,b.s/2);cx.restore()}
+raf=bits.length?requestAnimationFrame(tick):0}
+const msgs=["Bola tha mat daba, pagal kutta 😂","Phir daba diya?! Tu kabhi nahi sudhrega suar 🤦","Chal ab neeche chal, chutiya mat ban 👇"];let hm=0;
+$("#big").onclick=e=>{const b=e.currentTarget;b.classList.remove("shake");void b.offsetWidth;b.classList.add("shake");$("#hm").textContent=msgs[hm];boom(100);
+if(hm++>=2){setTimeout(()=>$("#cake").scrollIntoView({behavior:"smooth"}),700);hm=2}};
+$("#blow").onclick=()=>{$("#cakebox").classList.add("out");$("#cakemsg").textContent="Itni der se wish soch raha tha? Chal, ab sach hogi 🎉";boom(160);$("#blow").disabled=true;$("#blow").textContent="Done! 🎂"};
+let ri=0;function showR(){const n=$("#note");n.textContent=reasons[ri];n.style.background=bg[ri%4];n.style.transform="rotate("+(ri%2?1.5:-1.5)+"deg)";$("#count").textContent=(ri+1)+" / "+reasons.length}
+$("#next").onclick=()=>{ri=(ri+1)%reasons.length;showR()};showR();
+let mc=0;$("#mc").onclick=()=>{mc++;$("#mcn").textContent=mc+(mc>=10?" 🤣":"");if(mc%10==0)boom(80)};
+const cols=["#ff5fa2","#ffd23f","#3ee0ff","#7dff6a","#b28cff","#ff8a3d"];
+wishes.forEach((w,i)=>{const b=document.createElement("button");b.className="b";b.style.background=cols[i];b.textContent="🎈";b.setAttribute("aria-label","Gubbara "+(i+1));b.onclick=()=>{b.classList.add("gone");$("#wish").textContent=w;boom(40)};$("#sky").appendChild(b)});
+$("#sl").innerHTML=stats.map(s=>`<div class="stat"><div class="d"><span>${s[0]}</span><span>${s[1]}</span></div><div class="bar"><i style="background:${s[3]}" data-w="${s[2]}"></i></div></div>`).join("");
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll(".bar i").forEach(i=>i.style.width=i.dataset.w);o.disconnect()}})).observe($("#sl"));
+const gl=["Chutiya","Kamina","Suar","Bewakoof","Creep","Muthhal","Kutta","Pagal","Gadha","Ullu ka pattha","Nalayak","Harami","Nikamma"];
+const ch=gl.map((t,i)=>{const e=document.createElement("span");e.className="chip d";e.textContent=t;e.style.background=bg[i%4];e.style.setProperty("--rot",((i%5)-2)*2+"deg");$("#chips").appendChild(e);return e});
+$("#gb").onclick=e=>{e.currentTarget.disabled=true;ch.forEach((c,i)=>setTimeout(()=>c.classList.add("on"),i*220));setTimeout(()=>{$("#fin").classList.add("on");boom(180)},ch.length*220+300)};
+</script>
+</body>
+</html>
